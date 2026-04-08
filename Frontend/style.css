@@ -1,0 +1,201 @@
+:root {
+    --google-blue: #4285f4;
+    --google-red: #ea4335;
+    --google-yellow: #f4b400;
+    --google-green: #34a853;
+    --text-color: #202124;
+    --bg-color: #ffffff;
+    --footer-bg: #f2f2f2;
+    --border-color: #dadce0;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    color: var(--text-color);
+    background-color: var(--bg-color);
+    height: 100vh;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Navigation Header */
+.nav-header {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 30px;
+    align-items: center;
+}
+
+.nav-link {
+    text-decoration: none;
+    color: rgba(0, 0, 0, 0.87);
+    font-size: 13px;
+    margin: 0 10px;
+    transition: opacity 0.2s;
+}
+
+.nav-link:hover {
+    text-decoration: underline;
+}
+
+.signin-btn {
+    background-color: var(--google-blue);
+    color: white;
+    border: none;
+    padding: 9px 23px;
+    border-radius: 4px;
+    font-weight: 500;
+    cursor: pointer;
+    margin-left: 20px;
+}
+
+.apps-btn {
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 5px;
+    border-radius: 50%;
+}
+
+/* Main Content */
+.content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 10vh;
+}
+
+.logo-container {
+    font-size: 90px;
+    font-weight: 500;
+    letter-spacing: -5px;
+    margin-bottom: 30px;
+    user-select: none;
+}
+
+.logo-g { color: var(--google-blue); }
+.logo-o1 { color: var(--google-red); }
+.logo-o2 { color: var(--google-yellow); }
+.logo-g2 { color: var(--google-blue); }
+.logo-l { color: var(--google-green); }
+.logo-e { color: var(--google-red); }
+
+/* Search Box */
+.search-container {
+    width: 100%;
+    max-width: 584px;
+    margin-bottom: 25px;
+}
+
+.search-box {
+    display: flex;
+    align-items: center;
+    border: 1px solid var(--border-color);
+    border-radius: 24px;
+    padding: 8px 15px;
+    transition: box-shadow 0.2s;
+}
+
+.search-box:hover {
+    box-shadow: 0 1px 6px rgba(32, 33, 36, 0.28);
+    border-color: rgba(223, 225, 229, 0);
+}
+
+.search-input {
+    flex: 1;
+    border: none;
+    outline: none;
+    font-size: 16px;
+    padding: 5px 10px;
+}
+
+.search-icon, .mic-icon {
+    width: 20px;
+    height: 20px;
+    fill: #9aa0a6;
+    margin: 0 10px;
+}
+
+/* Buttons */
+.button-container {
+    display: flex;
+    gap: 12px;
+}
+
+.search-btn, .lucky-btn {
+    background-color: #f8f9fa;
+    border: 1px solid #f8f9fa;
+    color: #3c4043;
+    font-size: 14px;
+    padding: 0 16px;
+    line-height: 27px;
+    height: 36px;
+    min-width: 54px;
+    text-align: center;
+    cursor: pointer;
+    border-radius: 4px;
+    transition: border 0.1s, box-shadow 0.1s;
+}
+
+.search-btn:hover, .lucky-btn:hover {
+    box-shadow: 0 1px 1px rgba(0, 0, 0, 0.1);
+    background-color: #f8f9fa;
+    border: 1px solid #dadce0;
+    color: #202124;
+}
+
+/* Footer */
+.nav-footer {
+    background-color: var(--footer-bg);
+    border-top: 1px solid var(--border-color);
+}
+
+.footer-top {
+    padding: 15px 30px;
+    border-bottom: 1px solid var(--border-color);
+    color: rgba(0, 0, 0, 0.54);
+}
+
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 30px;
+}
+
+.footer-left, .footer-right {
+    display: flex;
+    gap: 20px;
+}
+
+/* Physics Classes */
+.gravity-element {
+    position: absolute !important;
+    z-index: 10;
+    pointer-events: auto;
+}
+
+#physics-canvas {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    pointer-events: none;
+    z-index: 1;
+}
+
+.falling {
+    cursor: grab;
+}
+
+.falling:active {
+    cursor: grabbing;
+}
